@@ -6,6 +6,8 @@ RUN pip install --no-cache-dir uv
 
 COPY pyproject.toml ./
 COPY ./app ./app
+COPY alembic.ini ./
+COPY migrations ./migrations
 
 COPY videos.json ./
 
