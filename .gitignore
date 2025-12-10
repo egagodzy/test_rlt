@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+app.log
+.python-version
+postgres_data/
+.env
+uv.lock
